@@ -119,6 +119,7 @@ jobs:
           (github.event_name != 'workflow_dispatch' ||
           github.event.inputs.dry_run != 'true')
         env:
+          TMDB_API_KEY: ${{ secrets.NUVIO_TMDB_API_KEY }}
           COVER_COMMIT_MESSAGE: Refresh editorial covers (${{ github.run_id }})
         run: |
           bash publish_covers.sh

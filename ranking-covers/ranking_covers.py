@@ -988,6 +988,7 @@ def selection_record(selection: Selection, position: int) -> dict[str, Any]:
     return {
         "position": position,
         "id": selection.identifier,
+        "poster": selection.poster_url,
         "name": selection.name,
         "type": "movie",
         "release": (

@@ -11,6 +11,16 @@ git pull --ff-only origin main
 npm ci --prefix localization --no-audit --no-fund
 node localization/build.cjs "$1"
 git add -- "localized/$1"
+case "$1" in
+  editorial-live) mode=editorial; report=editorial-live/reports/selection.json; ids=(trending imdb) ;;
+  new-popular) mode=ranking; report="$RUNNER_TEMP/ranking-covers-reports/selection.json"; ids=(rt metacritic) ;;
+esac
+if [[ -n "${mode:-}" ]]; then
+  python scripts/featured.py "$mode" "$report"
+  for id in "${ids[@]}"; do
+    git add -- verified-catalogs{,-tr}/catalog/movie/cover-"$id".json
+  done
+fi
 if ! git diff --cached --quiet; then
   git commit -m "Refresh Turkish labels for $1"
   git push origin HEAD:main
