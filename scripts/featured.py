@@ -46,6 +46,12 @@ def localized(row,data):
 
 def main(mode,path):
     report=read_json(path)
+    if mode=='ranking':
+        # Ranking reports deliberately omit private image addresses.
+        for cover in report['covers'].values():
+            for item in cover['posters']:
+                if not re.fullmatch('tt[0-9]+', item['id']):raise ValueError('Expected IMDb identifier')
+                item['poster']='https://images.metahub.space/poster/medium/'+item['id']+'/img'
     plan=(_editorial_plan if mode=='editorial' else _ranking_plan)(report,ROOT)
     for entry in plan:
         name=entry['cover']
