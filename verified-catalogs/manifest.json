@@ -1,6 +1,6 @@
 {
   "id": "com.nuvio.verifiedcurations",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Verified Collection Rows",
   "description": "Genre rows derived from public award-winning movie lists and a Rotten Tomatoes-ranked MDBList. Snapshot, December 2026.",
   "resources": [
@@ -144,6 +144,66 @@
       "type": "movie",
       "id": "golden-globe-all",
       "name": "All Winners"
+    },
+    {
+      "id": "cover-trending",
+      "type": "movie",
+      "name": "On the Cover",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-imdb",
+      "type": "movie",
+      "name": "On the Cover",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-rt",
+      "type": "movie",
+      "name": "On the Cover",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-metacritic",
+      "type": "movie",
+      "name": "On the Cover",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
     }
   ],
   "idPrefixes": [

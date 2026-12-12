@@ -24,7 +24,11 @@ jobs:
           NUVIO_MDBLIST_API_KEY: ${{ secrets.NUVIO_MDBLIST_API_KEY }}
         run: python3 scripts/refresh_catalogs.py
       - name: Mirror Turkish catalog data
-        run: cp -R verified-catalogs/catalog/. verified-catalogs-tr/catalog/
+        run: |
+          for file in verified-catalogs/catalog/movie/*.json; do
+            case "${file##*/}" in cover-*) continue ;; esac
+            cp "$file" verified-catalogs-tr/catalog/movie/
+          done
       - name: Publish changed catalogs
         run: |
           git config user.name 'github-actions[bot]'

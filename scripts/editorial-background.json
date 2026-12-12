@@ -1,0 +1,154 @@
+{
+  "trending": {
+    "en-US": [
+      {
+        "id": "tt22084616",
+        "name": "Spider-Man: Brand New Day",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt28498219",
+        "name": "Matchbox the Movie",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt35538033",
+        "name": "Resident Evil",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt29355505",
+        "name": "Toy Story 5",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt1190634",
+        "name": "The Boys",
+        "type": "series",
+        "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+        "releaseInfo": "2019"
+      }
+    ],
+    "tr-TR": [
+      {
+        "id": "tt22084616",
+        "name": "Örümcek-Adam: Yepyeni Bir Gün",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/9r8kzuHQ4m9vvoyJO3fVH5nj8yC.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt28498219",
+        "name": "Matchbox the Movie",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt35538033",
+        "name": "Resident Evil",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/yXs3qdcTxteZnZZH78xvm7Q6iK2.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt29355505",
+        "name": "Oyuncak Hikayesi 5",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/4LHyUPK4obqICeCt4rjhpQDOhJt.jpg",
+        "releaseInfo": "2026"
+      },
+      {
+        "id": "tt1190634",
+        "name": "The Boys",
+        "type": "series",
+        "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+        "releaseInfo": "2019"
+      }
+    ]
+  },
+  "imdb": {
+    "en-US": [
+      {
+        "id": "tt0111161",
+        "name": "The Shawshank Redemption",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+        "releaseInfo": "1994"
+      },
+      {
+        "id": "tt0245429",
+        "name": "Spirited Away",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+        "releaseInfo": "2001"
+      },
+      {
+        "id": "tt0071562",
+        "name": "The Godfather Part II",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
+        "releaseInfo": "1974"
+      },
+      {
+        "id": "tt6751668",
+        "name": "Parasite",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+        "releaseInfo": "2019"
+      },
+      {
+        "id": "tt0816692",
+        "name": "Interstellar",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
+        "releaseInfo": "2014"
+      }
+    ],
+    "tr-TR": [
+      {
+        "id": "tt0111161",
+        "name": "Esaretin Bedeli",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/bAEV6D3M4tRVGBZca69BMYtxxFv.jpg",
+        "releaseInfo": "1994"
+      },
+      {
+        "id": "tt0245429",
+        "name": "Ruhların Kaçışı",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/xvOEOMCzfV8qXkd1n1btZ8q4Psd.jpg",
+        "releaseInfo": "2001"
+      },
+      {
+        "id": "tt0071562",
+        "name": "Baba II",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/3Yaj5y25485A2YeixwayoP8ywZ0.jpg",
+        "releaseInfo": "1974"
+      },
+      {
+        "id": "tt6751668",
+        "name": "Parazit",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/nx7TmJDMkgyBc09DVo5ze52Wt3F.jpg",
+        "releaseInfo": "2019"
+      },
+      {
+        "id": "tt0816692",
+        "name": "Yıldızlararası",
+        "type": "movie",
+        "poster": "https://image.tmdb.org/t/p/w500/xbiycuc84TrieEWwkkuH2hoEa9S.jpg",
+        "releaseInfo": "2014"
+      }
+    ]
+  }
+}

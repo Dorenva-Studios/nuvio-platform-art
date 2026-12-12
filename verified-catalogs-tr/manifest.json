@@ -1,6 +1,6 @@
 {
   "id": "com.nuvio.verifiedcurations",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Doğrulanmış Koleksiyonlar",
   "description": "Otomatik güncellenen ödüllü yapımlar ve Rotten Tomatoes listeleri.",
   "resources": [
@@ -144,6 +144,66 @@
       "type": "movie",
       "id": "golden-globe-all",
       "name": "Tüm Kazananlar"
+    },
+    {
+      "id": "cover-trending",
+      "type": "movie",
+      "name": "Kapaktakiler",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-imdb",
+      "type": "movie",
+      "name": "Kapaktakiler",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-rt",
+      "type": "movie",
+      "name": "Kapaktakiler",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cover-metacritic",
+      "type": "movie",
+      "name": "Kapaktakiler",
+      "showInHome": false,
+      "extra": [
+        {
+          "name": "genre",
+          "isRequired": true,
+          "options": [
+            "Featured"
+          ]
+        }
+      ]
     }
   ],
   "idPrefixes": [

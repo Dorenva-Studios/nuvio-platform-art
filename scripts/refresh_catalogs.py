@@ -48,7 +48,7 @@ def refresh():
     if not TMDB_KEY or not MDB_KEY:
         raise RuntimeError('Both catalog API secrets are required')
     manifest = json.loads((ROOT / 'manifest.json').read_text())
-    catalogs = {item['id'] for item in manifest['catalogs']}
+    catalogs = {item['id'] for item in manifest['catalogs']} - {'cover-trending','cover-imdb','cover-rt','cover-metacritic'}
     expected = {x for x in catalogs if x.startswith(tuple(slug + '-' for slug in AWARDS))} | {'rt-top-250'}
     if expected != catalogs:
         raise ValueError('Unexpected catalog IDs in manifest')

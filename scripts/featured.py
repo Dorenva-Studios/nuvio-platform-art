@@ -66,6 +66,12 @@ def main(mode,path):
                 if not row['id'].startswith('tt'):raise ValueError('Unknown poster host')
                 row['poster']='https://images.metahub.space/poster/medium/'+row['id']+'/img'
         tr=[translate(row) for row in rows]
+        if mode=='editorial':
+            # The editorial template keeps several recognizable background posters.
+            fixed=read_json(ROOT/'scripts/editorial-background.json')[entry['slug']]
+            for batch,lang in [(rows,'en-US'),(tr,'tr-TR')]:
+                seen={r['id'] for r in batch}
+                batch.extend(r for r in fixed[lang] if r['id'] not in seen)
         for folder,items in [('verified-catalogs',rows),('verified-catalogs-tr',tr)]:
             dest=ROOT/folder/'catalog/movie'/('cover-'+entry['slug']+'.json')
             write_catalog(dest,items)
