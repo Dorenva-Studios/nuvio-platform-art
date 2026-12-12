@@ -176,4 +176,6 @@ jobs:
           github.ref == 'refs/heads/main' &&
           (github.event_name != 'workflow_dispatch' ||
           github.event.inputs.dry_run != 'true')
-        run: bash animation-live/publish_covers.sh
+        run: |
+          bash animation-live/publish_covers.sh
+          bash "$GITHUB_WORKSPACE/localization/publish.sh" animation-live

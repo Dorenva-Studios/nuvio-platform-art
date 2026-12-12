@@ -120,4 +120,6 @@ jobs:
           github.event.inputs.dry_run != 'true')
         env:
           COVER_COMMIT_MESSAGE: Refresh editorial covers (${{ github.run_id }})
-        run: bash publish_covers.sh
+        run: |
+          bash publish_covers.sh
+          bash "$GITHUB_WORKSPACE/localization/publish.sh" editorial-live

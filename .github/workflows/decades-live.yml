@@ -164,4 +164,6 @@ jobs:
           github.event.inputs.dry_run != 'true')
         env:
           DECADES_SUMMARY: ${{ runner.temp }}/decades-live-reports/summary.json
-        run: bash decades-live/publish_covers.sh
+        run: |
+          bash decades-live/publish_covers.sh
+          bash "$GITHUB_WORKSPACE/localization/publish.sh" decades-live

@@ -170,4 +170,6 @@ jobs:
           github.ref == 'refs/heads/main' &&
           (github.event_name != 'workflow_dispatch' ||
           github.event.inputs.dry_run != 'true')
-        run: bash general-new-live/publish_covers.sh
+        run: |
+          bash general-new-live/publish_covers.sh
+          bash "$GITHUB_WORKSPACE/localization/publish.sh" general-new-live
