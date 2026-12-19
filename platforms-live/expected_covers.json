@@ -1,6 +1,6 @@
 {
   "schema": "nuvio-cover-publisher/expected-png-v1",
-  "base_url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers",
+  "base_url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers",
   "format": "png",
   "content_type": "image/png",
   "count": 10,
@@ -9,7 +9,7 @@
       "folder_id": "folder-5r1u6e",
       "slug": "hulu",
       "file": "folder-5r1u6e.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-5r1u6e.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-5r1u6e.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -41,7 +41,7 @@
       "folder_id": "folder-e99ym9",
       "slug": "mubi",
       "file": "folder-e99ym9.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-e99ym9.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-e99ym9.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -73,7 +73,7 @@
       "folder_id": "folder-feift3",
       "slug": "paramount",
       "file": "folder-feift3.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-feift3.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-feift3.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -105,7 +105,7 @@
       "folder_id": "folder-n0eoke",
       "slug": "peacock",
       "file": "folder-n0eoke.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-n0eoke.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-n0eoke.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -137,7 +137,7 @@
       "folder_id": "folder-np-new",
       "slug": "new-releases",
       "file": "folder-np-new.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-np-new.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-np-new.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -169,7 +169,7 @@
       "folder_id": "folder-p0",
       "slug": "netflix",
       "file": "folder-p0.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-p0.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-p0.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -201,7 +201,7 @@
       "folder_id": "folder-p1",
       "slug": "disney",
       "file": "folder-p1.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-p1.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-p1.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -233,7 +233,7 @@
       "folder_id": "folder-p2",
       "slug": "prime-video",
       "file": "folder-p2.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-p2.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-p2.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -265,7 +265,7 @@
       "folder_id": "folder-p3",
       "slug": "hbo-max",
       "file": "folder-p3.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-p3.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-p3.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -297,7 +297,7 @@
       "folder_id": "folder-p4",
       "slug": "apple-tv",
       "file": "folder-p4.png",
-      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/platforms-live/covers/folder-p4.png",
+      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/folder-p4.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [

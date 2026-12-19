@@ -1,7 +1,7 @@
 # Refresh the ten shared English decade covers.
 #
 # Install this file at .github/workflows/decades-live.yml in
-# Dorenva-Studios/nuvio-platform-art and copy decades-live/ beside it.
+# gokalpgecekusu/nuvio-platform-art and copy decades-live/ beside it.
 #
 # Every 12 hours the workflow selects posters from TMDB /trending/all/week only,
 # re-renders the four verified poster slots, keeps the published cover for any

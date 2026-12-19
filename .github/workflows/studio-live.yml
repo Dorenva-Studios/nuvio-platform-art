@@ -1,6 +1,6 @@
 # Refresh the 14 English studio covers every 12 hours.
 #
-# Installed in Dorenva-Studios/nuvio-platform-art, which serves
+# Installed in gokalpgecekusu/nuvio-platform-art, which serves
 # covers/studios/<slug>.webp from the default branch (main); studio-live/ sits
 # beside this workflow. See studio-live/README.md for the exact steps.
 #

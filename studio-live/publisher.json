@@ -6,6 +6,6 @@
  "layout": "collection-cover reference wall (-21.9 deg cascade, 2:3 cards, no frame, mark left middle)",
  "repo_published_directory": "covers/studios",
  "repo_published_branch": "main",
- "base_url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/covers/studios",
- "note": "Serves covers/studios on the default branch of Dorenva-Studios/nuvio-platform-art. Pointing a Nuvio profile at these URLs is a separate, deliberate step and is not done by this workflow."
+ "base_url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/covers/studios",
+ "note": "Serves covers/studios on the default branch of gokalpgecekusu/nuvio-platform-art. Pointing a Nuvio profile at these URLs is a separate, deliberate step and is not done by this workflow."
 }

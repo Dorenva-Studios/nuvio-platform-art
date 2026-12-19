@@ -3,7 +3,7 @@ name: Refresh general live covers (12h)
 # Production publisher for the 83 Genres / Themes / World Cinema covers.
 #
 # Install this file at .github/workflows/general-live.yml in
-# Dorenva-Studios/nuvio-platform-art and install the staged general-new-live/
+# gokalpgecekusu/nuvio-platform-art and install the staged general-new-live/
 # directory beside it (see DEPLOYMENT.md in work/general-cover-publisher-png).
 #
 # The job rebuilds the shared English cover set from each folder's own live
@@ -11,7 +11,7 @@ name: Refresh general live covers (12h)
 # poster slots, independently verifies the layout, and commits ONLY the 83
 # lossless PNG composites to general-new-live/covers/.  The stable public URLs
 # are
-# https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/general-new-live/covers/<folder-id>.png
+# https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/general-new-live/covers/<folder-id>.png
 #
 # The PNG is the canonical lossless output.  Before any commit, the validator
 # proves every published PNG is pixel-exact against the pinned original outside

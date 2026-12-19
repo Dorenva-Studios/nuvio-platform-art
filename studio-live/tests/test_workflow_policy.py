@@ -75,7 +75,7 @@ class WorkflowPolicyTests(unittest.TestCase):
         self.assertEqual(pub["expected_count"], 14)
         self.assertEqual(
             pub["base_url"],
-            "https://raw.githubusercontent.com/Dorenva-Studios/"
+            "https://raw.githubusercontent.com/gokalpgecekusu/"
             "nuvio-platform-art/main/covers/studios",
         )
 
