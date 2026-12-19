@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Commit and publish only the validated studio cover WebPs.
 #
-# Safety model (mirrors the reviewed publishers in gokalpgecekusu/nuvio-platform-art):
+# Safety model (mirrors the reviewed publishers in Dorenva-Studios/nuvio-platform-art):
 #   * only runs from the configured publish branch (publisher.json);
 #   * refuses local commits that are not already on origin/<branch>;
 #   * independently validates the complete 14-file set before staging;

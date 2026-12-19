@@ -1,12 +1,12 @@
 # General live cover publisher (lossless PNG)
 
 Installed beside the GitHub workflow `general-live.yml` in
-`gokalpgecekusu/nuvio-platform-art`.
+`Dorenva-Studios/nuvio-platform-art`.
 
 - The workflow rebuilds the 83 covers and commits only
   `general-new-live/covers/<folder-id>.png`.
 - Public URL for every cover:
-  `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/general-new-live/covers/<folder-id>.png`
+  `https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/general-new-live/covers/<folder-id>.png`
 - The PNG is the canonical lossless composite and is byte-identical to
   the pinned original outside the four proved poster masks. A JPEG
   delivery copy cannot satisfy that proof because re-encoding changes

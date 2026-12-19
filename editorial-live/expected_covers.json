@@ -1,6 +1,6 @@
 {
   "schema": "nuvio-cover-publisher/expected-png-v1",
-  "base_url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers",
+  "base_url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/editorial-live/covers",
   "format": "png",
   "content_type": "image/png",
   "count": 4,
@@ -9,7 +9,7 @@
       "folder_id": "folder-byitt4",
       "slug": "top-picks",
       "file": "folder-byitt4.png",
-      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers/folder-byitt4.png",
+      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/editorial-live/covers/folder-byitt4.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -41,7 +41,7 @@
       "folder_id": "folder-np-pop",
       "slug": "trending-now",
       "file": "folder-np-pop.png",
-      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers/folder-np-pop.png",
+      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/editorial-live/covers/folder-np-pop.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -73,7 +73,7 @@
       "folder_id": "folder-np-seri",
       "slug": "movie-series",
       "file": "folder-np-seri.png",
-      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers/folder-np-seri.png",
+      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/editorial-live/covers/folder-np-seri.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [
@@ -105,7 +105,7 @@
       "folder_id": "folder-np-top",
       "slug": "top-rated",
       "file": "folder-np-top.png",
-      "url": "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers/folder-np-top.png",
+      "url": "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main/editorial-live/covers/folder-np-top.png",
       "format": "png",
       "content_type": "image/png",
       "canvas": [

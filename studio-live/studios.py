@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, asdict
 
-CDN = "https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main"
+CDN = "https://raw.githubusercontent.com/Dorenva-Studios/nuvio-platform-art/main"
 N3 = "https://raw.githubusercontent.com/luckynumb3rs/stremio-perfect-setup/main/collections/"
 
 

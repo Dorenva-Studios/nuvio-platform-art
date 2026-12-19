@@ -7,7 +7,7 @@ name: Refresh animation collection covers
 # for logo-only categories.  Only the real newest-released posters change.
 #
 # Install this file at .github/workflows/animation-live.yml in
-# gokalpgecekusu/nuvio-platform-art and copy animation-live/ beside it.
+# Dorenva-Studios/nuvio-platform-art and copy animation-live/ beside it.
 #
 # Required repository secret: NUVIO_TMDB_API_KEY (already used by the other
 # published-art workflows). It is exposed as TMDB_API_KEY only to the render
