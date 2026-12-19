@@ -1,11 +1,11 @@
 # Studio covers — live refresh (14 covers, every 12h)
 
 Publishes the 14 English studio covers to
-`covers/studios/<slug>.webp` in **midasmatterhorn/nuvio-platform-art** on the
+`covers/studios/<slug>.webp` in **gokalpgecekusu/nuvio-platform-art** on the
 default branch (`main`). Served at:
 
 ```
-https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/covers/studios/<slug>.webp
+https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/covers/studios/<slug>.webp
 ```
 
 The workflow (`.github/workflows/studio-live.yml`) runs at **00:13 and 12:13

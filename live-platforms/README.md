@@ -59,11 +59,11 @@ five URLs:
 
 | Platform | Shared URL |
 | --- | --- |
-| BBC | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/live-platforms/covers/BBC.jpg` |
-| ITV | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/live-platforms/covers/ITV.jpg` |
-| Channel 4 | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/live-platforms/covers/Channel-4.jpg` |
-| AMC | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/live-platforms/covers/AMC.jpg` |
-| FX | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/live-platforms/covers/FX.jpg` |
+| BBC | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/live-platforms/covers/BBC.jpg` |
+| ITV | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/live-platforms/covers/ITV.jpg` |
+| Channel 4 | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/live-platforms/covers/Channel-4.jpg` |
+| AMC | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/live-platforms/covers/AMC.jpg` |
+| FX | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/live-platforms/covers/FX.jpg` |
 
 Output paths are unchanged. `main` keeps the same URLs; GitHub's raw CDN may
 serve a cached copy briefly. Nuvio's own image cache behaviour is unchanged by

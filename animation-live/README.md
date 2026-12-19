@@ -1,7 +1,7 @@
 # Animation live covers
 
 Scheduled refresh for the **15 live Cartoons and Anime collection covers** in
-`midasmatterhorn/nuvio-platform-art`.
+`gokalpgecekusu/nuvio-platform-art`.
 
 This package is the publish-side integration of `work/animation-live-refresh`.
 It keeps the renderer's exact design and adds a conservative publisher:
@@ -20,7 +20,7 @@ this package.
 ## Install into the public repository
 
 Copy these two entries to the root of
-`midasmatterhorn/nuvio-platform-art`:
+`gokalpgecekusu/nuvio-platform-art`:
 
 ```text
 .github/workflows/animation-live.yml   -> .github/workflows/animation-live.yml
@@ -62,21 +62,21 @@ All 15 files live under `animation-live/covers/` on `main`:
 
 | Collection | Folder | Stable shared URL |
 | --- | --- | --- |
-| Cartoons | Morning cartoons | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-morning-cartoons.jpg` |
-| Cartoons | Disney | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-disney.jpg` |
-| Cartoons | Nickolodeon | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-nickolodeon.jpg` |
-| Cartoons | Cartoon Network | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-cartoon-network.jpg` |
-| Cartoons | Adult Animation | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-adult-animation.jpg` |
-| Cartoons | NICKTOONS | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-nicktoons.jpg` |
-| Cartoons | DISNEY XD | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-disney-xd.jpg` |
-| Cartoons | TV Tokyo | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-tv-tokyo.jpg` |
-| Cartoons | Teletoon | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/cartoons-teletoon.jpg` |
-| Anime | Discover Anime | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-discover-anime.jpg` |
-| Anime | Shonen & Action Anime | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-shonen-action-anime.jpg` |
-| Anime | Studio Spotlight | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-studio-spotlight.jpg` |
-| Anime | Isekai & Fantasy Sagas | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-isekai-fantasy-sagas.jpg` |
-| Anime | Slice of Life & Romance | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-slice-of-life-romance.jpg` |
-| Anime | Sports & Competition Anime | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/animation-live/covers/anime-sports-competition-anime.jpg` |
+| Cartoons | Morning cartoons | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-morning-cartoons.jpg` |
+| Cartoons | Disney | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-disney.jpg` |
+| Cartoons | Nickolodeon | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-nickolodeon.jpg` |
+| Cartoons | Cartoon Network | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-cartoon-network.jpg` |
+| Cartoons | Adult Animation | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-adult-animation.jpg` |
+| Cartoons | NICKTOONS | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-nicktoons.jpg` |
+| Cartoons | DISNEY XD | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-disney-xd.jpg` |
+| Cartoons | TV Tokyo | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-tv-tokyo.jpg` |
+| Cartoons | Teletoon | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/cartoons-teletoon.jpg` |
+| Anime | Discover Anime | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-discover-anime.jpg` |
+| Anime | Shonen & Action Anime | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-shonen-action-anime.jpg` |
+| Anime | Studio Spotlight | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-studio-spotlight.jpg` |
+| Anime | Isekai & Fantasy Sagas | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-isekai-fantasy-sagas.jpg` |
+| Anime | Slice of Life & Romance | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-slice-of-life-romance.jpg` |
+| Anime | Sports & Competition Anime | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/animation-live/covers/anime-sports-competition-anime.jpg` |
 
 The current profiles still point at commit-pinned `cover-audit/...` URLs. Moving
 both profiles to these stable URLs is a **one-time manual profile change owned

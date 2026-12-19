@@ -5,7 +5,7 @@ name: Refresh editorial covers (12h)
 # profile, never calls a Nuvio API, and never force-pushes.
 #
 # Copy to .github/workflows/editorial-live.yml in
-# midasmatterhorn/nuvio-platform-art.
+# gokalpgecekusu/nuvio-platform-art.
 
 on:
   schedule:

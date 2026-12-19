@@ -21,16 +21,16 @@ URLs stable whether a decade is replaced or preserved.
 
 | Decade | File | URL |
 |---|---|---|
-| 1930s | `decades-live/covers/folder-dc-1930.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1930.png` |
-| 1940s | `decades-live/covers/folder-dc-1940.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1940.png` |
-| 1950s | `decades-live/covers/folder-dc-1950.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1950.png` |
-| 1960s | `decades-live/covers/folder-dc-1960.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1960.png` |
-| 1970s | `decades-live/covers/folder-dc-1970.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1970.png` |
-| 1980s | `decades-live/covers/folder-dc-1980.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1980.png` |
-| 1990s | `decades-live/covers/folder-dc-1990.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-1990.png` |
-| 2000s | `decades-live/covers/folder-dc-2000.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-2000.png` |
-| 2010s | `decades-live/covers/folder-dc-2010.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-2010.png` |
-| 2020s | `decades-live/covers/folder-dc-2020.png` | `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/decades-live/covers/folder-dc-2020.png` |
+| 1930s | `decades-live/covers/folder-dc-1930.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1930.png` |
+| 1940s | `decades-live/covers/folder-dc-1940.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1940.png` |
+| 1950s | `decades-live/covers/folder-dc-1950.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1950.png` |
+| 1960s | `decades-live/covers/folder-dc-1960.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1960.png` |
+| 1970s | `decades-live/covers/folder-dc-1970.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1970.png` |
+| 1980s | `decades-live/covers/folder-dc-1980.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1980.png` |
+| 1990s | `decades-live/covers/folder-dc-1990.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-1990.png` |
+| 2000s | `decades-live/covers/folder-dc-2000.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-2000.png` |
+| 2010s | `decades-live/covers/folder-dc-2010.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-2010.png` |
+| 2020s | `decades-live/covers/folder-dc-2020.png` | `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/decades-live/covers/folder-dc-2020.png` |
 
 Both profiles (`baran`, `nihal`) should point at the **same ten URLs**. Setting
 them is a manual profile change and is intentionally out of scope here.

@@ -1,12 +1,12 @@
 # Editorial New & Popular live cover publisher (lossless PNG)
 
 Installed beside the GitHub workflow `editorial-live.yml` in
-`midasmatterhorn/nuvio-platform-art`.
+`gokalpgecekusu/nuvio-platform-art`.
 
 - The workflow rebuilds Trending Now, Top Picks, Top Rated on IMDb and
   Movie Series from each folder's own source, and commits only
   `editorial-live/covers/<folder-id>.png`.
-- Public URL for every cover: `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/editorial-live/covers/<folder-id>.png`.
+- Public URL for every cover: `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/editorial-live/covers/<folder-id>.png`.
 - The PNG is the canonical lossless composite and is byte-identical to
   the pinned original outside the proved poster masks.
 - Top Picks keeps its 1400x788 canvas with exactly doubled masks.

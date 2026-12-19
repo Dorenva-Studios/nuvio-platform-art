@@ -1,12 +1,12 @@
 # Platforms + New Releases live cover publisher (lossless PNG)
 
 Installed beside the GitHub workflow `platforms-live.yml` in
-`midasmatterhorn/nuvio-platform-art`.
+`gokalpgecekusu/nuvio-platform-art`.
 
 - The workflow rebuilds the ten 700x394 covers from each folder's own
   date-descending New Movies / New Series source.
 - It commits only `platforms-live/covers/<folder-id>.png`.
-- Public URL for every cover: `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/main/platforms-live/covers/<folder-id>.png`.
+- Public URL for every cover: `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/main/platforms-live/covers/<folder-id>.png`.
 - The PNG is the canonical lossless composite and is byte-identical to
   the pinned original outside the proved poster masks. A JPEG delivery
   copy cannot satisfy that proof.

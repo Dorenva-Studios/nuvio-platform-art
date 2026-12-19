@@ -213,7 +213,7 @@ python3 -m unittest discover -s ranking-covers/tests -v
 
 1. **Profile URLs are currently pinned to a commit.** The live inventory points
    at
-   `https://raw.githubusercontent.com/midasmatterhorn/nuvio-platform-art/2fc6f6b/…`.
+   `https://raw.githubusercontent.com/gokalpgecekusu/nuvio-platform-art/2fc6f6b/…`.
    Publishing new bytes to `main` does not change those pinned URLs. The owner
    must repoint the two cover/hero URLs at `refs/heads/main` (or another stable
    ref) in Nuvio. This package deliberately does not write Nuvio.

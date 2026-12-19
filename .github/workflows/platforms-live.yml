@@ -6,7 +6,7 @@ name: Refresh platforms + new releases covers (12h)
 # and never force-pushes.
 #
 # Copy to .github/workflows/platforms-live.yml in
-# midasmatterhorn/nuvio-platform-art.
+# gokalpgecekusu/nuvio-platform-art.
 
 on:
   schedule:
