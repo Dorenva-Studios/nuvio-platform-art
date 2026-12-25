@@ -1,22 +1,22 @@
 {
-  "version": "202612250620",
-  "generatedAt": "2026-12-25T06:20:36Z",
+  "version": "202612251402",
+  "generatedAt": "2026-12-25T14:02:39Z",
   "covers": {
     "nuvio": {
       "file": "nuvio.png",
-      "sha256": "d5e4cde3f0f1d1c5ce3dd26eaffb4778d2a4e127a6be0fe519f8b7867004b3f3"
+      "sha256": "4a2d2b89298f7ca9b85fd0a6946d308a150f6c31845555c1ad5a1eb4eb9ac227"
     },
     "youtube": {
       "file": "youtube.png",
-      "sha256": "9f35bcda6786776bff9fd48e6a428e1ab6f89c5c54f1d84be43fb778d7c7bff9"
+      "sha256": "4edd5b18e6c656fbeb28a87b588261483704fc779d91ebaaf5e6e88b700f1d74"
     },
     "ytmusic": {
       "file": "ytmusic.png",
-      "sha256": "2fdbb5f66d6f8b4b1328a5046c2c8279dc9744093b65c871bfafa62275133e8b"
+      "sha256": "bfd60aaaa1f7c7f1e624dcb8d534182767979e4facff4aad31ace758e33ec93b"
     },
     "googletv": {
       "file": "googletv.png",
-      "sha256": "362770e10eda683181486f8a7eeae8e281066d2bb02e8af1ca2e1d105295a9a8"
+      "sha256": "a94032ae8fc4379f6b27d4045acfa1cff98eb82e5e6d07d6afdda99fd0c1bbec"
     }
   }
 }
